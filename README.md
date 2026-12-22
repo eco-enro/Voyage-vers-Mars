@@ -54,3 +54,4 @@ Ce jeu, comprenant son livret de règles, les textes de ses cartes et sa charte 
 *   **Cadre Commercial ou Institutionnel :** Toute reproduction ou distribution à des fins commerciales, publicitaires, ou générant une compensation financière directe ou indirecte est **STRICTEMENT INTERDITE** sans l'accord écrit de l'auteur.
 
 📧 Contact pour les structures, ONG ou éditeurs engagés : **contact@eco-enro.org**             
+#climatechange #ScientistsWarningIntoAction
